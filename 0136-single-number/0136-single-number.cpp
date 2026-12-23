@@ -1,18 +1,14 @@
-#include <vector>
-using namespace std;
 
 class Solution {
-public:
-    int singleNumber(vector<int>& nums) {
-        int result = 0;
+       public int singleNumber(int[] nums) {
+           int xorResult = 0;
 
-        for(int num : nums)
-        {
-            result ^= num;
-        }
-        return result;
-    }
-};
+           for (int num : nums) {
+               xorResult ^= num; 
+           }
+           return xorResult;
+       }
+   }
 
 // Synced seamlessly with LeetHub Pro
 // Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
