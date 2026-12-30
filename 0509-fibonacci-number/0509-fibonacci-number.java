@@ -1,18 +1,19 @@
 class Solution {
     public int fib(int n) {
-        if(n <= 1)
-            return n;
-        int prev0 = 0;          //F(0)
-        int prev1 = 1;          //F(1)
+        int a = 0;
+        int b = 1;
 
-        for(int i = 2; i<= n; i++)
-        {
-            int current = prev0 + prev1;
-            prev0 = prev1;
-            prev1 = current;
-
+        if (n == 0) {
+            return 0;
         }
-        return prev1;
+        for (int i = 1; i <= n; i++) {
+
+            int c = a + b;
+
+            a = b;
+            b = c;
+        }
+        return a;
     }
 }
 
